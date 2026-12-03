@@ -1,0 +1,19 @@
+# Python, Jupyter, & Streamlit
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+
+# Raw transaction exports
+data/raw/*.csv
+data/raw/*.xlsx
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
