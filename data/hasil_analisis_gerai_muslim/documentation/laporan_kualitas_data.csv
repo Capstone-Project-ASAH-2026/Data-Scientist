@@ -1,0 +1,7 @@
+dataset,pemeriksaan,status,detail
+produk_clean,jumlah baris unik produk_id,PASS,"unique=1548, rows=1548"
+produk_clean,teks_produk tidak kosong,PASS,kosong=0
+transaksi_multikanal_clean,primary key ref_no unik,PASS,"unique=211, rows=211"
+transaksi_multikanal_clean,total_penjualan numerik,PASS,missing=0
+transaksi_multikanal_clean,waktu order valid,PASS,invalid_or_missing=0
+produk_clean,duplikasi seluruh baris,PASS,duplikasi=0

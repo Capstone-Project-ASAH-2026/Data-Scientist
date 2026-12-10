@@ -1,0 +1,11 @@
+tabel,jumlah_baris,jumlah_kolom,missing_values,duplikat_baris_penuh
+dim_produk,1548,56,29207,0
+fakta_pergerakan_stok,574,23,1132,0
+order,254,15,3,0
+penjualan_harian_produk,330,8,107,0
+penjualan_item,427,19,410,0
+penjualan_sku_bulanan,144,21,454,0
+peta_item_id,1543,3,0,0
+rincian_penjualan_order,211,15,0,0
+snapshot_stok,1543,25,3061,0
+stok_masuk,50,16,117,0

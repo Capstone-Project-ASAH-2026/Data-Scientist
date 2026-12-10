@@ -1,0 +1,269 @@
+nama_tabel,nama_kolom,tipe_data,deskripsi,contoh_nilai,penggunaan
+dim_produk,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,50 tanya jawab seputar masa aqil baligh|,analisis
+dim_produk,item_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,127290781,analisis
+dim_produk,parent_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,127290781,analisis
+dim_produk,name,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,50 Tanya Jawab Seputar Masa Aqil Baligh,analisis
+dim_produk,alternative_name,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Komik Om Squ,analisis
+dim_produk,classification_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,9901,analisis
+dim_produk,category,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Produk PO,analisis
+dim_produk,variant_label,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,HC,analisis
+dim_produk,variant_names,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SEB Bundling,analisis
+dim_produk,alternative_variant_name,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Kisah Sahabat Nabi,analisis
+dim_produk,collections,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Adab dan Akhlak,analisis
+dim_produk,brand,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,AS SALAM,analisis
+dim_produk,condition_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,N,analisis
+dim_produk,sku,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,PLT-MMS,analisis
+dim_produk,barcode,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,8999999001258,analisis
+dim_produk,buy_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,20000.0,analisis
+dim_produk,market_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,52000,analisis
+dim_produk,sell_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,37000,analisis
+dim_produk,pos_sell_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,52000,analisis
+dim_produk,pos_sell_price_dynamic,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+dim_produk,comission,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+dim_produk,customer_comission,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+dim_produk,is_customer_comission_percentage,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+dim_produk,track_inventory,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+dim_produk,stock_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,10,analisis
+dim_produk,hold_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,5,analisis
+dim_produk,low_stock_alert,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+dim_produk,uom,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,kg,analisis
+dim_produk,uom_name,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,,analisis
+dim_produk,uom_converter,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,,analisis
+dim_produk,uom_buy_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,,analisis
+dim_produk,uom_sell_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,,analisis
+dim_produk,uom_sell_price_pos,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,,analisis
+dim_produk,qty_fast_moving,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+dim_produk,weight_kg,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.1,analisis
+dim_produk,loyalty_points,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+dim_produk,published,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+dim_produk,pos_hidden,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+dim_produk,description,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,"!?Kenangan Ramadan seperti apa yang ingin kita tinggalkan di hati anak?
+
+Coba ingat lagi pengalaman Ramadan kita waktu kecil dulu, yang paling membekas mungkin bukan soal berapa banyak target yang berhasil diceklis...
+
+Tapi, bangun sahur dengan mata setengah terpejam.
+Menunggu azan magrib sambil bolak-balik melihat jam.
+Atau pertanyaan polos yang dulu kita tanyakan ke orang tua: ""Kenapa sih kita harus puasa?""
+
+Momen-momen kecil itulah yang membuat Ramadan selalu dinanti, dan diam-diam ikut menumbuhkan kita.
+
+Tahun ini, mari ciptakan momen itu bersama anak!
+
+Karena itu, perkenalkan...
+
+Dua buku yang saling melengkapi untuk menemani Ramadan keluarga.
+
+Mencari Ramadan yang Pas dan Atlas Ramadan
+
+ Satu buku menemani pengalaman Ramadan, satu buku membuka rasa ingin tahu anak.
+
+ Bersama dua buku ini, kita bisa:
+
+Mengajak anak menjalani Ramadan sebagai proses yang bisa dinikmati, bukan tuntutan untuk sempurna.
+
+Mengenal sejarah, tradisi, dan makna di balik Ramadan.
+Punya bahan obrolan hangat untuk ngabuburit bersama anak.
+dan semuanya dimulai dari membaca dua buku ini bersama!
+
+
+#mencariramadanyangpas #atlasramadan #ramadhan",analisis
+dim_produk,photo_1,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078b7917096.jpeg,analisis
+dim_produk,photo_2,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078b78057d3.jpeg,analisis
+dim_produk,photo_3,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078b790a5a6.jpeg,analisis
+dim_produk,photo_4,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078b791dc9e.jpeg,analisis
+dim_produk,photo_5,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078b7913914.jpeg,analisis
+dim_produk,photo_6,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078b791010b.jpeg,analisis
+dim_produk,photo_7,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078b7914080.jpeg,analisis
+dim_produk,photo_8,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6b078cd14bcdb.jpeg,analisis
+dim_produk,photo_9,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6afe7aa57740b.jpeg,analisis
+dim_produk,photo_10,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6afe7aa599526.jpeg,analisis
+dim_produk,notes,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,,analisis
+dim_produk,tax_free_item,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,No,analisis
+dim_produk,non_service_charge,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,No,analisis
+dim_produk,jumlah_foto,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,7,analisis
+dim_produk,punya_deskripsi,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,False,analisis
+dim_produk,harga_jual_di_bawah_hpp,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,False,analisis
+dim_produk,weight_kg_bersih,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.1,analisis
+fakta_pergerakan_stok,date,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-02 08:37:33,analisis
+fakta_pergerakan_stok,created_time,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-02 08:37:33,analisis
+fakta_pergerakan_stok,ref_no,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SP2610313CM9JV0E,analisis
+fakta_pergerakan_stok,type,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,ONLINE_SALE,analisis
+fakta_pergerakan_stok,product_group,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Komik Anak dan Remaja,analisis
+fakta_pergerakan_stok,product,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Walad dan Binti Ahlan,analisis
+fakta_pergerakan_stok,variant,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Seri 1,analisis
+fakta_pergerakan_stok,sku,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SAP-HJ0-2,analisis
+fakta_pergerakan_stok,uom,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,pcs,analisis
+fakta_pergerakan_stok,beginning_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,15,analisis
+fakta_pergerakan_stok,incoming_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+fakta_pergerakan_stok,outgoing_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+fakta_pergerakan_stok,balance_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,14,analisis
+fakta_pergerakan_stok,cost_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,33000.0,analisis
+fakta_pergerakan_stok,cost_amount,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,-33000.0,analisis
+fakta_pergerakan_stok,source_file,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Pergerakan_Stok-2026-11-01__2026-11-30.xlsx,analisis
+fakta_pergerakan_stok,item_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,117757881-66161269,analisis
+fakta_pergerakan_stok,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,walad dan binti ahlan|seri 1,analisis
+fakta_pergerakan_stok,tanggal_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-10-31,analisis
+fakta_pergerakan_stok,kanal,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SP,analisis
+fakta_pergerakan_stok,kanal_nama,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Shopee,analisis
+fakta_pergerakan_stok,order_dibatalkan,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,False,analisis
+fakta_pergerakan_stok,produk_masih_aktif,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,True,analisis
+order,ref_no,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,115626111000000165 ,analisis
+order,tanggal_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-10,analisis
+order,waktu_proses,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-10 11:20:30,analisis
+order,kanal,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,POS,analisis
+order,kanal_nama,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Kasir (POS),analisis
+order,jumlah_baris,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+order,jumlah_item_unik,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+order,jumlah_judul_unik,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+order,total_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+order,qty_batal,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+order,qty_bersih,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+order,total_hpp,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,40000.0,analisis
+order,status,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,selesai,analisis
+order,hari_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Tuesday,analisis
+order,jeda_proses_hari,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.0,analisis
+penjualan_harian_produk,tanggal_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-08-24,analisis
+penjualan_harian_produk,item_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,124787708-69086994,analisis
+penjualan_harian_produk,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,the journey of rasulullah muhammad ahlan sirah nabawiyah|eb,analisis
+penjualan_harian_produk,product,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,The Journey Of Rasulullah Muhammad Ahlan Sirah Nabawiyah,analisis
+penjualan_harian_produk,variant,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,EB,analisis
+penjualan_harian_produk,product_group,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Kisah Shahih Inspiratif,analisis
+penjualan_harian_produk,qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+penjualan_harian_produk,jumlah_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+penjualan_item,tanggal_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-10-31,analisis
+penjualan_item,date,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-02 08:37:33,analisis
+penjualan_item,tanggal_proses,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-02,analisis
+penjualan_item,ref_no,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SP2610313CM9JV0E,analisis
+penjualan_item,kanal,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SP,analisis
+penjualan_item,kanal_nama,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Shopee,analisis
+penjualan_item,type,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,ONLINE_SALE,analisis
+penjualan_item,order_dibatalkan,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,False,analisis
+penjualan_item,item_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,117757881-66161269,analisis
+penjualan_item,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,walad dan binti ahlan|seri 1,analisis
+penjualan_item,product,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Walad dan Binti Ahlan,analisis
+penjualan_item,variant,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Seri 1,analisis
+penjualan_item,product_group,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Komik Anak dan Remaja,analisis
+penjualan_item,sku,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SAP-HJ0-2,analisis
+penjualan_item,qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+penjualan_item,cost_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,33000.0,analisis
+penjualan_item,stok_setelah,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,14,analisis
+penjualan_item,qty_batal,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+penjualan_item,qty_bersih,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+penjualan_sku_bulanan,bulan,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11,analisis
+penjualan_sku_bulanan,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,karakter baik seri zaid dan hana 10 buku ahlan|,analisis
+penjualan_sku_bulanan,product,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Karakter Baik Seri Zaid dan Hana 10 Buku Ahlan,analisis
+penjualan_sku_bulanan,alternative_name,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Adab Mulia Tasmim,analisis
+penjualan_sku_bulanan,variant,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Bobi si Raksasa Pemalu,analisis
+penjualan_sku_bulanan,group,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Adab Dan Akhlak,analisis
+penjualan_sku_bulanan,sku,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,P1A-NJA,analisis
+penjualan_sku_bulanan,barcode,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,8999999000749,analisis
+penjualan_sku_bulanan,brand,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Tasmim Kids,analisis
+penjualan_sku_bulanan,sold_qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+penjualan_sku_bulanan,subtotal_sales_amount,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,115000,analisis
+penjualan_sku_bulanan,discount_item_amount,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+penjualan_sku_bulanan,prorate_discount_billing,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,11500.0,analisis
+penjualan_sku_bulanan,prorate_redeem_billing,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+penjualan_sku_bulanan,total_sales_return,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+penjualan_sku_bulanan,total_sales_amount,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,103500.0,analisis
+penjualan_sku_bulanan,total_cost_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,43750.0,analisis
+penjualan_sku_bulanan,profit,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,59750.0,analisis
+penjualan_sku_bulanan,total_sales_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+penjualan_sku_bulanan,average_qty_sold,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1.0,analisis
+penjualan_sku_bulanan,margin,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.5773,analisis
+peta_item_id,item_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,92518055,analisis
+peta_item_id,parent_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,92518055,analisis
+peta_item_id,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,pkn pendidikan karakter nabawiyah nabawiyyah ustadz abdul kholiq|,analisis
+rincian_penjualan_order,bulan,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11,analisis
+rincian_penjualan_order,ref_no,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,115626111000000165,analisis
+rincian_penjualan_order,sumber,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,POINT OF SALE,analisis
+rincian_penjualan_order,kanal_nama,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Kasir (POS),analisis
+rincian_penjualan_order,waktu_order,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-10 11:20:30,analisis
+rincian_penjualan_order,waktu_bayar,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-10 11:21:32,analisis
+rincian_penjualan_order,total_penjualan,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,63200,analisis
+rincian_penjualan_order,pengiriman,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+rincian_penjualan_order,penjualan_tanpa_ongkir,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,63200,analisis
+rincian_penjualan_order,diskon,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+rincian_penjualan_order,modal,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,40000,analisis
+rincian_penjualan_order,laba,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,23200,analisis
+rincian_penjualan_order,margin,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.3671,analisis
+rincian_penjualan_order,biaya_layanan,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+rincian_penjualan_order,tambahan_pembayaran,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+snapshot_stok,tanggal_snapshot,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-12-05,analisis
+snapshot_stok,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,10 menit pintar coding tanpa pusing|,analisis
+snapshot_stok,parent_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,99388324,analisis
+snapshot_stok,product,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,10 Menit Pintar Coding Tanpa Pusing,analisis
+snapshot_stok,variant,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+snapshot_stok,sku,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,P1S-NLF,analisis
+snapshot_stok,group,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Coding,analisis
+snapshot_stok,brand,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Pustaka Sawo Kecik,analisis
+snapshot_stok,weight_kg,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.2,analisis
+snapshot_stok,stock,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+snapshot_stok,uom,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,kg,analisis
+snapshot_stok,track_inventory,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+snapshot_stok,buy_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,18000.0,analisis
+snapshot_stok,sell_price_online,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,50000,analisis
+snapshot_stok,sell_price_pos,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,50000,analisis
+snapshot_stok,total_buy,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.0,analisis
+snapshot_stok,total_sell_online,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+snapshot_stok,total_sell_pos,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+snapshot_stok,item_id,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,99388324,analisis
+snapshot_stok,low_stock_alert,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,1,analisis
+snapshot_stok,qty_terjual_periode,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0,analisis
+snapshot_stok,rata2_jual_per_hari,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.0,analisis
+snapshot_stok,hari_persediaan,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,0.0,analisis
+snapshot_stok,status,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Dead Stock,analisis
+snapshot_stok,peringatan_stok,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,True,analisis
+stok_masuk,transaction_no,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,IN26111000000327,analisis
+stok_masuk,date,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-10,analisis
+stok_masuk,product,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Kevin dan Kawan Kawan PJB Pengen Jadi Baik,analisis
+stok_masuk,variant,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Kevin Dan Bajak Laut,analisis
+stok_masuk,sku,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,SAP-HJ0-0,analisis
+stok_masuk,brand,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,,analisis
+stok_masuk,category,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Komik Anak dan Remaja,analisis
+stok_masuk,note,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,Tereliye,analisis
+stok_masuk,qty,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,10,analisis
+stok_masuk,buy_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,37000.0,analisis
+stok_masuk,subtotal,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,370000.0,analisis
+stok_masuk,avg_buy_price,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,37000.0,analisis
+stok_masuk,sell_price_online,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,60000,analisis
+stok_masuk,sell_price_pos,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,60000,analisis
+stok_masuk,posted_at,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,2026-11-11 12:39:41,analisis
+stok_masuk,product_key,object,Kolom sumber. Deskripsi rinci perlu disesuaikan dengan kamus data asal.,kevin dan kawan kawan pjb pengen jadi baik|kevin dan bajak laut,analisis
+produk_clean,produk_id,object,Kolom hasil preprocessing produk untuk AI/RAG,127290781,data_produk_ai (kolaborasi dengan AE)
+produk_clean,item_id,object,Kolom hasil preprocessing produk untuk AI/RAG,127290781,data_produk_ai (kolaborasi dengan AE)
+produk_clean,parent_id,object,Kolom hasil preprocessing produk untuk AI/RAG,127290781,data_produk_ai (kolaborasi dengan AE)
+produk_clean,product_key,object,Kolom hasil preprocessing produk untuk AI/RAG,50 tanya jawab seputar masa aqil baligh|,data_produk_ai (kolaborasi dengan AE)
+produk_clean,sku,object,Kolom hasil preprocessing produk untuk AI/RAG,PLT-MMS,data_produk_ai (kolaborasi dengan AE)
+produk_clean,barcode,object,Kolom hasil preprocessing produk untuk AI/RAG,8999999001258,data_produk_ai (kolaborasi dengan AE)
+produk_clean,nama_produk,object,Kolom hasil preprocessing produk untuk AI/RAG,50 Tanya Jawab Seputar Masa Aqil Baligh,data_produk_ai (kolaborasi dengan AE)
+produk_clean,nama_varian,object,Kolom hasil preprocessing produk untuk AI/RAG,SEB Bundling,data_produk_ai (kolaborasi dengan AE)
+produk_clean,category,object,Kolom hasil preprocessing produk untuk AI/RAG,Produk PO,data_produk_ai (kolaborasi dengan AE)
+produk_clean,brand,object,Kolom hasil preprocessing produk untuk AI/RAG,AS SALAM,data_produk_ai (kolaborasi dengan AE)
+produk_clean,harga,Int64,Kolom hasil preprocessing produk untuk AI/RAG,37000,data_produk_ai (kolaborasi dengan AE)
+produk_clean,usia_rekomendasi,float64,Kolom hasil preprocessing produk untuk AI/RAG,,data_produk_ai (kolaborasi dengan AE)
+produk_clean,target_pembaca,float64,Kolom hasil preprocessing produk untuk AI/RAG,,data_produk_ai (kolaborasi dengan AE)
+produk_clean,sinopsis,float64,Kolom hasil preprocessing produk untuk AI/RAG,,data_produk_ai (kolaborasi dengan AE)
+produk_clean,stock_qty,Int64,Kolom hasil preprocessing produk untuk AI/RAG,10,data_produk_ai (kolaborasi dengan AE)
+produk_clean,hold_qty,Int64,Kolom hasil preprocessing produk untuk AI/RAG,5,data_produk_ai (kolaborasi dengan AE)
+produk_clean,status_ketersediaan,object,Kolom hasil preprocessing produk untuk AI/RAG,tersedia,data_produk_ai (kolaborasi dengan AE)
+produk_clean,description,object,Kolom hasil preprocessing produk untuk AI/RAG,"!?Kenangan Ramadan seperti apa yang ingin kita tinggalkan di hati anak? Coba ingat lagi pengalaman Ramadan kita waktu kecil dulu, yang paling membekas mungkin bukan soal berapa banyak target yang berhasil diceklis... Tapi, bangun sahur dengan mata setengah terpejam. Menunggu azan magrib sambil bolak-balik melihat jam. Atau pertanyaan polos yang dulu kita tanyakan ke orang tua: ""Kenapa sih kita harus puasa?"" Momen-momen kecil itulah yang membuat Ramadan selalu dinanti, dan diam-diam ikut menumbuhkan kita. Tahun ini, mari ciptakan momen itu bersama anak! Karena itu, perkenalkan... Dua buku yang saling melengkapi untuk menemani Ramadan keluarga. Mencari Ramadan yang Pas dan Atlas Ramadan Satu buku menemani pengalaman Ramadan, satu buku membuka rasa ingin tahu anak. Bersama dua buku ini, kita bisa: Mengajak anak menjalani Ramadan sebagai proses yang bisa dinikmati, bukan tuntutan untuk sempurna. Mengenal sejarah, tradisi, dan makna di balik Ramadan. Punya bahan obrolan hangat untuk ngabuburit bersama anak. dan semuanya dimulai dari membaca dua buku ini bersama! #mencariramadanyangpas #atlasramadan #ramadhan",data_produk_ai (kolaborasi dengan AE)
+produk_clean,teks_produk,object,Kolom hasil preprocessing produk untuk AI/RAG,"Nama produk: 50 Tanya Jawab Seputar Masa Aqil Baligh. Kategori: Produk PO. Harga jual: Rp37,000. Stok tersedia: 10.",data_produk_ai (kolaborasi dengan AE)
+transaksi_multikanal_clean,bulan,object,Kolom transaksi hasil penyeragaman,2026-11,dashboard
+transaksi_multikanal_clean,ref_no,object,Kolom transaksi hasil penyeragaman,115626111000000165,dashboard
+transaksi_multikanal_clean,sumber,object,Kolom transaksi hasil penyeragaman,POINT OF SALE,dashboard
+transaksi_multikanal_clean,kanal_nama,object,Kolom transaksi hasil penyeragaman,Kasir (POS),dashboard
+transaksi_multikanal_clean,waktu_order,datetime64[ns],Kolom transaksi hasil penyeragaman,2026-11-10 11:20:30,dashboard
+transaksi_multikanal_clean,waktu_bayar,datetime64[ns],Kolom transaksi hasil penyeragaman,2026-11-10 11:21:32,dashboard
+transaksi_multikanal_clean,total_penjualan,Int64,Kolom transaksi hasil penyeragaman,63200,dashboard
+transaksi_multikanal_clean,pengiriman,Int64,Kolom transaksi hasil penyeragaman,0,dashboard
+transaksi_multikanal_clean,penjualan_tanpa_ongkir,Int64,Kolom transaksi hasil penyeragaman,63200,dashboard
+transaksi_multikanal_clean,diskon,Int64,Kolom transaksi hasil penyeragaman,0,dashboard
+transaksi_multikanal_clean,modal,Int64,Kolom transaksi hasil penyeragaman,40000,dashboard
+transaksi_multikanal_clean,laba,Int64,Kolom transaksi hasil penyeragaman,23200,dashboard
+transaksi_multikanal_clean,margin,Float64,Kolom transaksi hasil penyeragaman,0.3671,dashboard
+transaksi_multikanal_clean,biaya_layanan,Int64,Kolom transaksi hasil penyeragaman,0,dashboard
+transaksi_multikanal_clean,tambahan_pembayaran,Int64,Kolom transaksi hasil penyeragaman,0,dashboard
+transaksi_multikanal_clean,channel_source,object,Kolom transaksi hasil penyeragaman,POINT OF SALE,dashboard
+transaksi_multikanal_clean,channel,object,Kolom transaksi hasil penyeragaman,pos,dashboard
+transaksi_multikanal_clean,status,object,Kolom transaksi hasil penyeragaman,selesai,dashboard
+transaksi_multikanal_clean,order_date,object,Kolom transaksi hasil penyeragaman,2026-11-10,dashboard

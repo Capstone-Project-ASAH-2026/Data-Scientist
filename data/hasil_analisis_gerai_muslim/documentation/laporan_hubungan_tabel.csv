@@ -1,0 +1,7 @@
+hubungan,coverage,jumlah_left_non_null
+peta_item_id.item_id -> dim_produk.item_id,1.0,1543
+peta_item_id.product_key -> dim_produk.product_key,1.0,1543
+penjualan_item.item_id -> dim_produk.item_id,0.955503512880562,427
+penjualan_item.ref_no -> rincian_penjualan_order.ref_no,0.765807962529274,427
+rincian_penjualan_order.ref_no -> order.ref_no,0.9620853080568721,211
+snapshot_stok.item_id -> dim_produk.item_id,1.0,1543
