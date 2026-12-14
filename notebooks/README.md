@@ -58,14 +58,9 @@ Tabel berikut merangkum file yang dibuat notebook. Ukuran file membantu memastik
 | `data/hasil_analisis_gerai_muslim/dashboard_preparation/agregasi_penjualan_kanal.csv` | 345 |
 | `data/hasil_analisis_gerai_muslim/dashboard_preparation/agregasi_produk_terlaris.csv` | 7,280 |
 | `data/hasil_analisis_gerai_muslim/dashboard_preparation/transaksi_multikanal_clean.csv` | 33,940 |
-| `data/hasil_analisis_gerai_muslim/data_dictionary.csv` | 19,922 |
 | `data/hasil_analisis_gerai_muslim/documentation/data_dictionary.csv` | 32,669 |
 | `data/hasil_analisis_gerai_muslim/documentation/laporan_hubungan_tabel.csv` | 426 |
 | `data/hasil_analisis_gerai_muslim/documentation/laporan_kualitas_data.csv` | 434 |
 | `data/hasil_analisis_gerai_muslim/documentation/ringkasan_ukuran_tabel.csv` | 369 |
-| `data/hasil_analisis_gerai_muslim/laporan_kualitas_data.csv` | 390 |
-| `data/hasil_analisis_gerai_muslim/penjualan_per_kanal.csv` | 144 |
-| `data/hasil_analisis_gerai_muslim/ringkasan_ukuran_tabel.csv` | 275 |
-| `data/hasil_analisis_gerai_muslim/stok_masuk_per_tanggal.csv` | 34 |
 
 **Interpretasi:** file transaksi dan agregasi dipakai sebagai masukan dashboard; file produk dipakai sebagai handoff data produk kepada AE; file dokumentasi dipakai untuk audit dan pemahaman kolom.
