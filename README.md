@@ -1,8 +1,11 @@
 # Data Scientist — Gerai Muslim
 
 Repository ini menyiapkan data analitik dan dashboard penjualan multi-kanal untuk
-Gerai Muslim. Seluruh proses dashboard berjalan lokal; file sumber dan hasil
-preprocessing tidak ditimpa.
+Gerai Muslim. File sumber dan hasil preprocessing tidak ditimpa.
+
+## Dashboard online
+
+Buka dashboard melalui [Analitik Multi-Kanal Gerai Muslim](https://data-scientist-dglc8t5qcdqqfk3ob9sqix.streamlit.app/).
 
 ## Menjalankan dashboard
 
