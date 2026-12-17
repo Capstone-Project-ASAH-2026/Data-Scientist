@@ -4,6 +4,10 @@ README ini merangkum cara membaca notebook, keputusan preprocessing, batasan dat
 
 Notebook utama: [Gerai_Muslim_Data_Analysis.ipynb](./Gerai_Muslim_Data_Analysis.ipynb). Ini adalah notebook terbaru yang menggunakan nama notebook sebelumnya.
 
+Bukti analisis untuk mendukung ringkasan dashboard tersedia di
+[Analisis_Data_Science_Gerai_Muslim.ipynb](./Analisis_Data_Science_Gerai_Muslim.ipynb).
+Notebook ini membaca hasil preprocessing tanpa mengubahnya.
+
 ## 1. Konfigurasi dan library
 Notebook membaca sumber dari `data/processed/` dan menulis hasil ke `data/hasil_analisis_gerai_muslim/`. Sumber tidak ditimpa.
 
