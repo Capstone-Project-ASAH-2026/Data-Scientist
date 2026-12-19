@@ -1,0 +1,11 @@
+tabel,baris,duplikat_baris_penuh,sel_kosong,persentase_sel_kosong
+dim_produk,1548,0,29207,33.69
+fakta_pergerakan_stok,574,0,1132,8.57
+order,254,0,3,0.08
+penjualan_harian_produk,330,0,107,4.05
+penjualan_item,427,0,410,5.05
+penjualan_sku_bulanan,144,0,454,15.01
+peta_item_id,1543,0,0,0.0
+rincian_penjualan_order,211,0,0,0.0
+snapshot_stok,1543,0,3061,7.94
+stok_masuk,50,0,117,14.62
